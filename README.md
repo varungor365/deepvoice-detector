@@ -152,3 +152,11 @@ GPL-3.0 - See [LICENSE](LICENSE)
 ---
 
 *AI security tool for deepfake detection.* 🔐🎙️
+
+## Who this is for
+
+DeepVoice Detector is an applied machine-learning project for exploring deepfake voice detection with spectral features, MFCCs, and audio classification workflows. Review dataset quality and false-positive behavior before using any model for consequential decisions.
+
+## Why star this repository
+
+Star this project if audio ML, synthetic-speech detection, deepfake research, or reproducible feature-engineering experiments are useful to you.
